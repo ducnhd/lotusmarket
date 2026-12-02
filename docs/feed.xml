@@ -5,8 +5,16 @@
 <link>https://ducnhd.github.io/lotusmarket/</link>
 <description>Auto-generated Vietnamese stock market reports + open-source toolkit updates. Free, deterministic, no hot picks.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 30 Nov 2026 21:36:05 +0000</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 06:01:39 +0000</lastBuildDate>
 <atom:link href="https://ducnhd.github.io/lotusmarket/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+  <title>📊 Daily VN stock report — 2026-12-02</title>
+  <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-02.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-12-02.html</guid>
+  <pubDate>Wed, 02 Dec 2026 08:30:00 +0000</pubDate>
+  <category>report</category>
+  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
 <item>
   <title>📊 Daily VN stock report — 2026-11-30</title>
   <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-30.html</link>
@@ -14,6 +22,16 @@
   <pubDate>Mon, 30 Nov 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
+<item>
+  <title>📝 BVH tăng 6.9% hôm nay 30/11 — cohort lịch sử nói gì?</title>
+  <link>https://ducnhd.github.io/lotusmarket/blog/2026-11-30-event-mover-bvh.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-11-30-event-mover-bvh.html</guid>
+  <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+  <category>blog</category>
+  <description>## BVH bật +6.95% trong một phiên — volume lại vắng bóng, lịch sử nói gì?
+
+Bảo Việt (BVH) đóng cửa hôm nay tại **58,500 VND**, tăng **+6.95%** so với phiên trước — mức tăng một ngày hiếm thấy với một cổ phiếu thuộc nhóm bảo hiểm vốn thường vận động chậm. Điều bất thường là mức tăng mạnh như vậy lại đi kèm khối lượng giao dịch chỉ **103,320 cổ phiếu**, tương đương **0.2× MA20 volume*…</description>
 </item>
 <item>
   <title>📊 Daily VN stock report — 2026-11-27</title>
@@ -260,22 +278,6 @@ Cuối năm 2021, các group chứng khoán Facebook tràn ngập screenshot lã
   <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-04.html</link>
   <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-04.html</guid>
   <pubDate>Wed, 04 Nov 2026 08:30:00 +0000</pubDate>
-  <category>report</category>
-  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
-</item>
-<item>
-  <title>📊 Daily VN stock report — 2026-11-03</title>
-  <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-03.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-03.html</guid>
-  <pubDate>Tue, 03 Nov 2026 08:30:00 +0000</pubDate>
-  <category>report</category>
-  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
-</item>
-<item>
-  <title>📊 Daily VN stock report — 2026-11-02</title>
-  <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-02.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-02.html</guid>
-  <pubDate>Mon, 02 Nov 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
 </item>
