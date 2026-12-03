@@ -5,7 +5,7 @@
 <link>https://ducnhd.github.io/lotusmarket/</link>
 <description>Auto-generated Vietnamese stock market reports + open-source toolkit updates. Free, deterministic, no hot picks.</description>
 <language>vi</language>
-<lastBuildDate>Thu, 03 Dec 2026 10:31:54 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 19:01:01 +0000</lastBuildDate>
 <atom:link href="https://ducnhd.github.io/lotusmarket/feed.xml" rel="self" type="application/rss+xml" />
 <item>
   <title>📊 Daily VN stock report — 2026-12-03</title>
@@ -14,6 +14,29 @@
   <pubDate>Thu, 03 Dec 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
+<item>
+  <title>📝 VHM giảm 6.8% hôm nay 03/12 — cohort lịch sử nói gì?</title>
+  <link>https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-vhm.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-vhm.html</guid>
+  <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+  <category>blog</category>
+  <description>## VHM rơi gần 7% trong một phiên — RSI chạm vùng hiếm gặp
+
+Phiên hôm nay, Vinhomes (VHM) đóng cửa ở 55.000 đồng sau khi mất **6,78%** chỉ trong một phiên giao dịch. Thanh khoản đạt 1.940.700 cổ phiếu — chỉ bằng 0,4 lần trung bình 20 phiên, tức là giá rơi mà không có lực mua nào đáng kể đứng ra đỡ. Câu hỏi đặt ra từ data: những lần trước VHM rơi đến vùng RSI này, thị trường đã phản ứng ra s…</description>
+</item>
+<item>
+  <title>📝 SSB giảm 6.2% hôm nay 03/12 — cohort lịch sử nói gì?</title>
+  <link>https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-ssb.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-ssb.html</guid>
+  <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+  <category>blog</category>
+  <description>## SSB giảm 6.25% trong một phiên — thanh khoản cạn kiệt nói lên điều gì?
+
+Phiên hôm nay, cổ phiếu SSB ghi nhận mức giảm 6.25%, đóng cửa tại 15,000 VND. Điều đáng chú ý không chỉ là mức giảm mạnh, mà còn là bối cảnh khối lượng giao dịch cực kỳ thưa thớt đi kèm. Liệu đây là nhịp điều chỉnh kỹ thuật bình thường, hay tín hiệu gì đó sâu hơn đang được thị trường định giá lại?
+
+---
+…</description>
 </item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-02</title>
@@ -262,22 +285,6 @@ Cuối năm 2021, các group chứng khoán Facebook tràn ngập screenshot lã
   <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-09.html</link>
   <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-09.html</guid>
   <pubDate>Mon, 09 Nov 2026 08:30:00 +0000</pubDate>
-  <category>report</category>
-  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
-</item>
-<item>
-  <title>📊 Daily VN stock report — 2026-11-06</title>
-  <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-06.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-06.html</guid>
-  <pubDate>Fri, 06 Nov 2026 08:30:00 +0000</pubDate>
-  <category>report</category>
-  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
-</item>
-<item>
-  <title>📊 Daily VN stock report — 2026-11-05</title>
-  <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-05.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-05.html</guid>
-  <pubDate>Thu, 05 Nov 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
 </item>
