@@ -2,9 +2,10 @@ name: Python Tests
 
 on:
   push:
-    paths: ['python/**']
+    paths: ['python/**', 'README.md', '.github/workflows/python-test.yml']
   pull_request:
-    paths: ['python/**']
+    paths: ['python/**', 'README.md', '.github/workflows/python-test.yml']
+  workflow_dispatch:
 
 jobs:
   test:
