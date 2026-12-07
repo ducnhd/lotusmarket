@@ -121,23 +121,25 @@ jobs:
           # Race fix: Telegram message would arrive before reader can open
           # the blog if Pi sync (every 1min cron) and GH Pages (1-3min build)
           # haven't caught up yet → 404. Poll both URLs until they return 200
-          # or timeout (up to ~4 min) before posting.
+          # or timeout (up to ~10 min each) before posting. Site sync has taken
+          # more than 4 min on some days, so a timeout only warns: the post is
+          # still broadcast instead of the job failing (bash -e).
           PI_URL="https://lotus.leo-inc.bid/blog/${SLUG}"
           PAGES_URL="https://ducnhd.github.io/lotusmarket/blog/${SLUG}.html"
 
           wait_for() {
             local url="$1"; local label="$2"
-            for i in $(seq 1 24); do
+            for i in $(seq 1 60); do
               if curl -fsS -o /dev/null --max-time 5 "$url"; then
                 echo "${label} ready after $((i*10))s: $url"; return 0
               fi
               sleep 10
             done
-            echo "::warning::${label} NOT ready after 240s — proceeding anyway: $url"
+            echo "::warning::${label} NOT ready after 600s — proceeding anyway: $url"
             return 1
           }
-          wait_for "$PI_URL" "Pi (lotus.leo-inc.bid)"
-          wait_for "$PAGES_URL" "GitHub Pages"
+          wait_for "$PI_URL" "Site (lotus.leo-inc.bid)" || true
+          wait_for "$PAGES_URL" "GitHub Pages" || true
 
       - name: Post link to Telegram
         if: steps.gen.outputs.path != '' && env.TELEGRAM_BOT_TOKEN != '' && env.TELEGRAM_CHANNEL != '' && steps.gate.outputs.broadcast == 'true'
