@@ -40,3 +40,6 @@ CLAUDE.md
 
 # Personal social media drafts (not for public repo)
 /docs/social/
+
+# Copied from the root README at build time (hatchling rejects ../README.md)
+python/README.md

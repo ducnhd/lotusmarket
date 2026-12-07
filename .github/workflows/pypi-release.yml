@@ -17,6 +17,8 @@ jobs:
           python-version: '3.11'
       - name: Install build tools
         run: pip install build
+      - name: Copy README into the package dir
+        run: cp README.md python/README.md
       - name: Build package
         working-directory: python
         run: python -m build

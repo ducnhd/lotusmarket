@@ -350,11 +350,14 @@ client_opus = AIClient(AIConfig(api_key="sk-ant-...", model="claude-opus-4-6", m
 | **technical** | `technical` | `lotusmarket.technical` | RSI (Wilder's smoothing), MA20/50/200, Momentum, Signal (BUY/SELL/HOLD), Score (0-100), Dashboard, Weekly aggregation |
 | **sentiment** | `sentiment` | `lotusmarket.sentiment` | Vietnamese financial keyword analysis — 70+ keywords with weights, score -1.0 to +1.0 |
 | **signals** | `signals` | `lotusmarket.signals` | Volume surge detection (z-score or ratio), domestic buy/sell pressure (bid/ask ratio) |
-| **market** | `market` | `lotusmarket.market` | Market pulse scoring (0-100, green/yellow/red), sector flow ranking, risk indicators (VIX, yield curve, news sentiment, Fed trend) |
-| **portfolio** | `portfolio` | `lotusmarket.portfolio` | Time-weighted returns (TWR), 6-factor confidence scoring (0-100) |
+| **market** | `market` | `lotusmarket.market` | Market pulse scoring (0-100, green/yellow/red), sector flow ranking, risk indicators (VIX, yield curve, news sentiment, Fed trend), per-ticker seasonal months, sector-rotation breadth |
+| **portfolio** | `portfolio` | `lotusmarket.portfolio` | Time-weighted returns (TWR), 6-factor confidence scoring (0-100), relative Kelly position sizing with a per-position cap |
 | **nlu** | `nlu` | `lotusmarket.nlu` | Vietnamese intent classification (5 intents), ticker extraction, timeframe detection |
 | **backtest** | `backtest` | `lotusmarket.backtest` | Strategy backtesting — RSI, MA cross, combined. Win rate, max drawdown, buy & hold comparison |
 | **types** | `types` | `lotusmarket.types` | StockData, KBSQuote, VN30 list, sector mappings, trading fee constants |
+| **stats** | `stats` | `lotusmarket.stats` | Significance tests for strategy claims: sign-flip permutation p-value, block-bootstrap CI, top-day concentration, small OLS |
+| **audit** | `audit` | `lotusmarket.audit` | Financial health from quarterly statements: Sloan accruals, Piotroski F, Altman Z″, Beneish M → verdict; price reaction vs report date |
+| **newstag** | `newstag` | `lotusmarket.newstag` | Link Vietnamese news to listed tickers (1,600+ company names) and label material events (results, leadership, legal, capital…), rule-based, precision first |
 
 ### AI analysis (requires CLAUDE_API_KEY)
 
@@ -371,7 +374,7 @@ client_opus = AIClient(AIConfig(api_key="sk-ant-...", model="claude-opus-4-6", m
 |---------|-----|--------|------|
 | **VPS** | `fetchers.VPS(ctx, "ACB")` | `fetchers.vps("ACB")` | Real-time: price, volume, change%, foreign buy/sell, bid/ask |
 | **Entrade** | `fetchers.EntradeHistory(ctx, "ACB", 200)` | `fetchers.entrade_history("ACB", 200)` | Historical daily OHLCV (up to 1000 days) |
-| **KBS** | `fetchers.KBS(ctx, "ACB")` | `fetchers.kbs("ACB")` | Fundamentals: P/E, P/B, EPS, Beta, Dividend Yield, Market Cap |
+| **KBS** | `fetchers.KBS(ctx, "ACB")` | `fetchers.kbs("ACB")` | Fundamentals: P/E, P/B, EPS, BVPS, Dividend Yield, Market Cap |
 | **Fallback** | `fetchers.StockWithFallback(ctx, "ACB")` | `fetchers.stock_with_fallback("ACB")` | VPS primary, Entrade backup (3 retries + backoff) |
 
 > Python fetchers require `httpx`: `pip install lotusmarket[fetchers]`
@@ -382,7 +385,7 @@ client_opus = AIClient(AIConfig(api_key="sk-ant-...", model="claude-opus-4-6", m
 |--------|-----|------|------|
 | VPS | bgapidatafeed.vps.com.vn | Real-time quotes, foreign flow, bid/ask volumes | Public |
 | Entrade | services.entrade.com.vn | Historical daily OHLCV candles | Public |
-| KBS | kbbuddywts.kbsec.com.vn | Fundamental metrics (P/E, P/B, EPS, Beta) | Public |
+| KBS (fundamentals) | iq.vietcap.com.vn (KBS endpoint blocked since 2026-07) | P/E, P/B, EPS, BVPS, market cap, dividend yield | Public |
 | SSI | iboard-query.ssi.com.vn | VN30/HNX30 index component lists | Public |
 
 ## Technical Analysis Details
@@ -473,6 +476,16 @@ no API key, no operating cost.
 Browse the live archive: <https://ducnhd.github.io/lotusmarket/>
 
 ## Changelog
+
+### v0.6.0
+
+- **fetchers/kbs fix** (Go + Python) — KBS now blocks public requests ([#1](https://github.com/ducnhd/lotusmarket/issues/1)). `KBS()` / `kbs()` keep their signature and `KBSQuote` type but read from Vietcap IQ: P/E, P/B, market cap, dividend yield (%), latest OHLC. EPS and BVPS are derived as close ÷ P/E and close ÷ P/B; `beta` and `volume` are no longer available and return 0.
+- **stats** (Go + Python) — sign-flip permutation p-value, moving-block bootstrap CI of the annualised mean, top-day share (is the edge a few lucky days?), small OLS solver.
+- **audit** (Go + Python) — auditor-style health check from a company's own quarterly statements: Sloan accruals, Piotroski F-score, Altman Z″, Beneish M-score, combined into a verdict with Vietnamese explanations; `PriceVsReport` measures the price reaction around publication. Pure, no I/O. It explains a company's state; it is not a buy signal.
+- **newstag** (Go + Python) — rule-based Vietnamese news tagger: links an article to the listed companies it is about (embedded map of 1,600+ registered names, brand aliases, symbol cues) and labels material events (results, leadership change, prosecution, trading suspension, capital actions…), with negation and round-up handling. Precision first: no model calls. Go stays stdlib-only (built-in Vietnamese Unicode normalisation).
+- **market** — `SeasonalMonths` / `seasonal_months` (a ticker's historically strong months, from past years only) and `BreadthFraction` / `BreadthSignal` (sector-rotation breadth).
+- **portfolio** — `KellyWeights` / `kelly_weights` (relative Kelly μ/σ² sizing with a per-position cap and equal-weight fallback) and `TopNByScore` / `top_n_by_score`.
+- **packaging** — the PyPI build now copies the root README into `python/` (current hatchling rejects `../README.md`).
 
 ### v0.5.0
 

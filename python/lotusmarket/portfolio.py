@@ -143,3 +143,73 @@ def position_confidence(
     weighted_sum = sum(c[k] * weights[k] for k in c if k in weights)
     final = round(weighted_sum / total_w) if total_w > 0 else 0
     return ConfidenceDetail(score=final, components=c)
+
+
+# --- Kelly position sizing -----------------------------------------------------
+
+DEFAULT_KELLY_WINDOW = 90
+DEFAULT_KELLY_MAX_WEIGHT = 0.35
+_KELLY_MIN_RETURNS = 30
+_KELLY_SIGMA_FLOOR = 1e-4
+
+
+def top_n_by_score(scores: Dict[str, float], n: int) -> List[str]:
+    """The n highest-scoring tickers, ties broken by ticker."""
+    return sorted(scores, key=lambda k: (-scores[k], k))[: max(n, 0)]
+
+
+def kelly_weights(
+    closes: Dict[str, List[float]],
+    picks: List[str],
+    window: int = DEFAULT_KELLY_WINDOW,
+    max_weight: float = DEFAULT_KELLY_MAX_WEIGHT,
+) -> Dict[str, float]:
+    """Size picks by relative Kelly fraction mu/sigma^2 of trailing log-returns.
+
+    closes maps ticker to daily closes, oldest first. Tickers with too little
+    history or a non-positive edge get 0. If no pick has a positive edge, all
+    picks get equal weight. Weights sum to 1 and are capped at max_weight
+    (relaxed to the equal share when there are too few picks).
+    """
+    if not picks:
+        return {}
+    f: Dict[str, float] = {}
+    for t in picks:
+        c = closes.get(t) or []
+        if len(c) < window:
+            continue
+        tail = c[-window:]
+        rets = [math.log(b / a) for a, b in zip(tail, tail[1:]) if a > 0 and b > 0]
+        if len(rets) < _KELLY_MIN_RETURNS:
+            continue
+        mu = sum(rets) / len(rets)
+        sd = math.sqrt(sum((r - mu) ** 2 for r in rets) / (len(rets) - 1))
+        sd = max(sd, _KELLY_SIGMA_FLOOR)
+        k = mu / (sd * sd)
+        if k > 0:
+            f[t] = k
+    total = sum(f.values())
+    if total <= 0:
+        return {t: 1.0 / len(picks) for t in picks}
+    out = {t: k / total for t, k in f.items()}
+    cap = max(max_weight, 1.0 / len(picks))
+    for _ in range(8):
+        excess = below = 0.0
+        below_n = 0
+        for t, w in out.items():
+            if w > cap + 1e-12:
+                excess += w - cap
+                out[t] = cap
+            elif w < cap - 1e-12:
+                below += w
+                below_n += 1
+        if excess <= 1e-12:
+            break
+        if below_n == 0:
+            add = excess / len(out)
+            out = {t: w + add for t, w in out.items()}
+            break
+        for t, w in out.items():
+            if w < cap - 1e-12:
+                out[t] = w + (excess * (w / below) if below > 0 else excess / below_n)
+    return out

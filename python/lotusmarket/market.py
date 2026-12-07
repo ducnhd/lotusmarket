@@ -484,3 +484,35 @@ def identify_trigger(s: RegimeSignals) -> Tuple[str, str]:
         detail = f"Foreign net flow: {s.foreign_flow:.0f}B VND"
 
     return source, detail
+
+
+# --- Seasonality & sector breadth ---------------------------------------------
+
+
+def seasonal_months(month_returns: dict, top_n: int = 2, min_years: int = 3) -> List[int]:
+    """A ticker's strongest calendar months, from PAST years only.
+
+    month_returns maps month (1-12) to that month's return in each past year.
+    A month needs at least min_years observations and a positive mean; when
+    nothing qualifies the answer is no months rather than the least-bad one.
+    Returns at most top_n months, sorted by calendar month.
+    """
+    cands = [
+        (sum(r) / len(r), m)
+        for m, r in month_returns.items()
+        if len(r) >= max(min_years, 1) and sum(r) / len(r) > 0
+    ]
+    cands.sort(key=lambda c: (-c[0], c[1]))
+    return sorted(m for _, m in cands[: max(top_n, 0)])
+
+
+def breadth_fraction(returns: List[float], threshold: float) -> float:
+    """Share of a sector's members whose one-day return reached threshold (inclusive)."""
+    if not returns:
+        return 0.0
+    return sum(1 for r in returns if r >= threshold) / len(returns)
+
+
+def breadth_signal(up_fraction: float, members: int, min_members: int, min_fraction: float) -> bool:
+    """True when a large enough share of a large enough sector moved together."""
+    return members >= min_members and up_fraction >= min_fraction
