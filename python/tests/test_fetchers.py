@@ -59,3 +59,36 @@ def test_parse_entrade_valid():
 def test_parse_pipe_vol():
     assert _parse_pipe_vol("22.5|100570|d") == 100570
     assert _parse_pipe_vol("") == 0
+
+
+def test_parse_vci_fundamentals_valid():
+    from lotusmarket.fetchers.kbs import parse_vci_fundamentals
+
+    # Rows out of order: the latest quarter and bar must win.
+    ratios = {
+        "data": [
+            {"yearReport": 2026, "quarter": 3, "marketCap": 1.2e14, "pe": 7.25, "pb": 1.125, "dividendYield": 0.0734},
+            {"yearReport": 2026, "quarter": 2, "marketCap": 1, "pe": 99, "pb": 99, "dividendYield": 0},
+        ]
+    }
+    prices = {
+        "data": [
+            {"openPrice": 19850, "highPrice": 20100, "lowPrice": 19750, "closingPrice": 20300, "tradingTime": 1796342400},
+            {"openPrice": 1, "highPrice": 1, "lowPrice": 1, "closingPrice": 1, "tradingTime": 1796256000},
+        ]
+    }
+    q = parse_vci_fundamentals(ratios, prices, "ACB")
+    assert q.date == "2026-12-04"
+    assert q.close == 20300
+    assert q.pe == 7.25 and q.pb == 1.125
+    assert abs(q.eps - 2800) < 1e-6
+    assert abs(q.bvps - 20300 / 1.125) < 1e-6
+    assert abs(q.dividend_yield - 7.34) < 1e-9
+
+
+def test_parse_vci_fundamentals_empty():
+    import pytest
+    from lotusmarket.fetchers.kbs import parse_vci_fundamentals
+
+    with pytest.raises(ValueError):
+        parse_vci_fundamentals({"data": []}, {"data": []}, "ZZZZ")
