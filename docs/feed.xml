@@ -5,8 +5,16 @@
 <link>https://ducnhd.github.io/lotusmarket/</link>
 <description>Auto-generated Vietnamese stock market reports + open-source toolkit updates. Free, deterministic, no hot picks.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 07 Dec 2026 22:03:22 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 20:44:14 +0000</lastBuildDate>
 <atom:link href="https://ducnhd.github.io/lotusmarket/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+  <title>📊 Daily VN stock report — 2026-12-08</title>
+  <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-08.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-12-08.html</guid>
+  <pubDate>Tue, 08 Dec 2026 08:30:00 +0000</pubDate>
+  <category>report</category>
+  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-07</title>
   <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-07.html</link>
@@ -14,6 +22,22 @@
   <pubDate>Mon, 07 Dec 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
+<item>
+  <title>📝 Cổ tức 10% — sang trọng hay bẫy giảm giá? Phân tích data ex-date VN30</title>
+  <link>https://ducnhd.github.io/lotusmarket/blog/2026-12-07-myth-c-tc-cao--du-t-tt.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-12-07-myth-c-tc-cao--du-t-tt.html</guid>
+  <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+  <category>blog</category>
+  <description># Cổ Tức Cao Không Phải &#34;Tiền Miễn Phí&#34; — Data 16 Năm Nói Gì?
+
+Cổ tức cao là dấu hiệu của một khoản đầu tư tốt — đây là một trong những niềm tin phổ biến nhất trên thị trường chứng khoán Việt Nam, và data 16 năm cho thấy niềm tin đó đang đánh đổi tăng trưởng thực sự lấy cảm giác an toàn.
+
+---
+
+## Câu chuyện bắt đầu từ một buổi sáng nhận cổ tức
+
+Hãy tưởng tượng: bạn mua cổ…</description>
 </item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-04</title>
@@ -32,16 +56,6 @@
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
 </item>
 <item>
-  <title>📝 VHM giảm 6.8% hôm nay 03/12 — cohort lịch sử nói gì?</title>
-  <link>https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-vhm.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-vhm.html</guid>
-  <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  <category>blog</category>
-  <description>## VHM rơi gần 7% trong một phiên — RSI chạm vùng hiếm gặp
-
-Phiên hôm nay, Vinhomes (VHM) đóng cửa ở 55.000 đồng sau khi mất **6,78%** chỉ trong một phiên giao dịch. Thanh khoản đạt 1.940.700 cổ phiếu — chỉ bằng 0,4 lần trung bình 20 phiên, tức là giá rơi mà không có lực mua nào đáng kể đứng ra đỡ. Câu hỏi đặt ra từ data: những lần trước VHM rơi đến vùng RSI này, thị trường đã phản ứng ra s…</description>
-</item>
-<item>
   <title>📝 SSB giảm 6.2% hôm nay 03/12 — cohort lịch sử nói gì?</title>
   <link>https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-ssb.html</link>
   <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-ssb.html</guid>
@@ -53,6 +67,16 @@ Phiên hôm nay, cổ phiếu SSB ghi nhận mức giảm 6.25%, đóng cửa t�
 
 ---
 …</description>
+</item>
+<item>
+  <title>📝 VHM giảm 6.8% hôm nay 03/12 — cohort lịch sử nói gì?</title>
+  <link>https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-vhm.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-vhm.html</guid>
+  <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+  <category>blog</category>
+  <description>## VHM rơi gần 7% trong một phiên — RSI chạm vùng hiếm gặp
+
+Phiên hôm nay, Vinhomes (VHM) đóng cửa ở 55.000 đồng sau khi mất **6,78%** chỉ trong một phiên giao dịch. Thanh khoản đạt 1.940.700 cổ phiếu — chỉ bằng 0,4 lần trung bình 20 phiên, tức là giá rơi mà không có lực mua nào đáng kể đứng ra đỡ. Câu hỏi đặt ra từ data: những lần trước VHM rơi đến vùng RSI này, thị trường đã phản ứng ra s…</description>
 </item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-02</title>
@@ -261,24 +285,6 @@ Hôm nay dòng tiền nội trong rổ VN30+HNX30 chỉ còn **31.8% buy-pressur
   <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-11.html</link>
   <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-11.html</guid>
   <pubDate>Wed, 11 Nov 2026 08:30:00 +0000</pubDate>
-  <category>report</category>
-  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
-</item>
-<item>
-  <title>📝 Dòng tiền VN30 nghiêng bán hôm nay 11/11 — regime nào đang dẫn dắt?</title>
-  <link>https://ducnhd.github.io/lotusmarket/blog/2026-11-11-event-flow.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-11-11-event-flow.html</guid>
-  <pubDate>Wed, 11 Nov 2026 00:00:00 +0000</pubDate>
-  <category>blog</category>
-  <description>## Áp lực bán phủ kín VN30+HNX30 — lịch sử 9 năm nói gì về đợt này?
-
-Hôm nay dòng tiền nội tổng của rổ VN30+HNX30 chỉ ghi nhận buy-pressure ở mức **27.4%** — ngưỡng mà thị trường thường gọi thẳng là &#34;bán mạnh&#34;. Con số này không phải cảm tính, mà là tỷ lệ khối lượng mua chủ động so với tổng khớp lệnh. Câu hỏi mà data 9 năm sẽ trả lời: khi áp lực bán áp đảo đến mức này, thị t…</description>
-</item>
-<item>
-  <title>📊 Daily VN stock report — 2026-11-10</title>
-  <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-10.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-10.html</guid>
-  <pubDate>Tue, 10 Nov 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
 </item>
