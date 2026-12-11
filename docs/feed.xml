@@ -5,8 +5,16 @@
 <link>https://ducnhd.github.io/lotusmarket/</link>
 <description>Auto-generated Vietnamese stock market reports + open-source toolkit updates. Free, deterministic, no hot picks.</description>
 <language>vi</language>
-<lastBuildDate>Wed, 09 Dec 2026 23:38:12 +0000</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 01:50:03 +0000</lastBuildDate>
 <atom:link href="https://ducnhd.github.io/lotusmarket/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+  <title>📊 Daily VN stock report — 2026-12-11</title>
+  <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-11.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-12-11.html</guid>
+  <pubDate>Fri, 11 Dec 2026 08:30:00 +0000</pubDate>
+  <category>report</category>
+  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-09</title>
   <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-09.html</link>
@@ -277,14 +285,6 @@ Hôm nay dòng tiền nội trong rổ VN30+HNX30 chỉ còn **31.8% buy-pressur
   <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-13.html</link>
   <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-13.html</guid>
   <pubDate>Fri, 13 Nov 2026 08:30:00 +0000</pubDate>
-  <category>report</category>
-  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
-</item>
-<item>
-  <title>📊 Daily VN stock report — 2026-11-12</title>
-  <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-12.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-12.html</guid>
-  <pubDate>Thu, 12 Nov 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
 </item>
