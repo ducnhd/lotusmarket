@@ -5,8 +5,16 @@
 <link>https://ducnhd.github.io/lotusmarket/</link>
 <description>Auto-generated Vietnamese stock market reports + open-source toolkit updates. Free, deterministic, no hot picks.</description>
 <language>vi</language>
-<lastBuildDate>Fri, 11 Dec 2026 01:50:03 +0000</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 01:46:50 +0000</lastBuildDate>
 <atom:link href="https://ducnhd.github.io/lotusmarket/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+  <title>📊 Daily VN stock report — 2026-12-12</title>
+  <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-12.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-12-12.html</guid>
+  <pubDate>Sat, 12 Dec 2026 08:30:00 +0000</pubDate>
+  <category>report</category>
+  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-11</title>
   <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-11.html</link>
@@ -14,6 +22,16 @@
   <pubDate>Fri, 11 Dec 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
+<item>
+  <title>📝 Dòng tiền VN30 nghiêng bán hôm nay 11/12 — regime nào đang dẫn dắt?</title>
+  <link>https://ducnhd.github.io/lotusmarket/blog/2026-12-11-event-flow.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-12-11-event-flow.html</guid>
+  <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+  <category>blog</category>
+  <description>## Áp lực bán phủ kín VN30+HNX30 — dữ liệu nói gì về 60 ngày tới?
+
+Phiên hôm nay, buy-pressure đo trên rổ tổng hợp VN30 và HNX30 chỉ còn 24.1% — ngưỡng mà hệ thống phân loại thẳng là **&#34;bán mạnh&#34;**. Con số này không phải cảm tính; nó là tỉ lệ dòng tiền mua thực sự so với toàn bộ thanh khoản khớp lệnh nội tổng. Câu hỏi đặt ra: lịch sử 9 năm từng ghi nhận những phiên tương tự, và thị …</description>
 </item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-09</title>
@@ -267,24 +285,6 @@ VRE hiện đóng cửa tại **23,500 VND**, ghi nhận mức giảm **3.29%** 
   <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-16.html</link>
   <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-16.html</guid>
   <pubDate>Mon, 16 Nov 2026 08:30:00 +0000</pubDate>
-  <category>report</category>
-  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
-</item>
-<item>
-  <title>📝 Dòng tiền VN30 nghiêng bán hôm nay 16/11 — regime nào đang dẫn dắt?</title>
-  <link>https://ducnhd.github.io/lotusmarket/blog/2026-11-16-event-flow.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-11-16-event-flow.html</guid>
-  <pubDate>Mon, 16 Nov 2026 00:00:00 +0000</pubDate>
-  <category>blog</category>
-  <description>## Áp lực bán phủ kín VN30+HNX30 — lịch sử nói gì?
-
-Hôm nay dòng tiền nội trong rổ VN30+HNX30 chỉ còn **31.8% buy-pressure** — tức gần 7 phần 10 thanh khoản đang nghiêng về phía bán. Con số này đủ để xếp phiên hôm nay vào nhóm **&#34;bán mạnh&#34;** theo thang phân loại của Lotus AI. Câu hỏi mà data 9 năm sẽ trả lời: sau những lần thị trường rơi vào trạng thái tương tự, giá đi về đâu trong 60 ngày tiếp…</description>
-</item>
-<item>
-  <title>📊 Daily VN stock report — 2026-11-13</title>
-  <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-13.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-13.html</guid>
-  <pubDate>Fri, 13 Nov 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
 </item>
