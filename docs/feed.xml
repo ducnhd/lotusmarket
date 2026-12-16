@@ -5,7 +5,7 @@
 <link>https://ducnhd.github.io/lotusmarket/</link>
 <description>Auto-generated Vietnamese stock market reports + open-source toolkit updates. Free, deterministic, no hot picks.</description>
 <language>vi</language>
-<lastBuildDate>Wed, 16 Dec 2026 03:52:06 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 19:04:23 +0000</lastBuildDate>
 <atom:link href="https://ducnhd.github.io/lotusmarket/feed.xml" rel="self" type="application/rss+xml" />
 <item>
   <title>📊 Daily VN stock report — 2026-12-16</title>
@@ -14,6 +14,22 @@
   <pubDate>Wed, 16 Dec 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
+<item>
+  <title>📝 Sốc global hôm nay 16/12 — VN30 chịu ảnh hưởng ra sao? Cohort lookup</title>
+  <link>https://ducnhd.github.io/lotusmarket/blog/2026-12-16-event-global.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-12-16-event-global.html</guid>
+  <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+  <category>blog</category>
+  <description>## Khi Nỗi Sợ Lan Từ Wall Street Sang Hà Nội
+
+Đêm qua S&amp;P 500 đóng cửa giảm 1,30%, Hang Seng mất thêm 2,25%, và VIX chạm 25,4 — ngưỡng mà thị trường toàn cầu bắt đầu thở không đều. Câu hỏi thực tế là: lần trước VIX vượt 25 và dòng tiền ngoại rút mạnh khỏi châu Á, VN-Index đã đi đâu trong 60 ngày tiếp theo?
+
+---
+
+### ① Chuyện gì đang xảy ra — đọc thẳng từ số
+
+Ba con số hôm nay tạo thành m…</description>
 </item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-15</title>
@@ -279,14 +295,6 @@ VRE hiện đóng cửa tại **23,500 VND**, ghi nhận mức giảm **3.29%** 
   <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-19.html</link>
   <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-19.html</guid>
   <pubDate>Thu, 19 Nov 2026 08:30:00 +0000</pubDate>
-  <category>report</category>
-  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
-</item>
-<item>
-  <title>📊 Daily VN stock report — 2026-11-18</title>
-  <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-18.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-18.html</guid>
-  <pubDate>Wed, 18 Nov 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
 </item>
