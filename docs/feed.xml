@@ -5,8 +5,16 @@
 <link>https://ducnhd.github.io/lotusmarket/</link>
 <description>Auto-generated Vietnamese stock market reports + open-source toolkit updates. Free, deterministic, no hot picks.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 15 Dec 2026 05:29:36 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 03:52:06 +0000</lastBuildDate>
 <atom:link href="https://ducnhd.github.io/lotusmarket/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+  <title>📊 Daily VN stock report — 2026-12-16</title>
+  <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-16.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-12-16.html</guid>
+  <pubDate>Wed, 16 Dec 2026 08:30:00 +0000</pubDate>
+  <category>report</category>
+  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-15</title>
   <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-15.html</link>
@@ -14,6 +22,22 @@
   <pubDate>Tue, 15 Dec 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
+<item>
+  <title>📝 VCB vs CTG: 2 bank lớn nhất VN — ai thắng 10 năm qua, và lý do</title>
+  <link>https://ducnhd.github.io/lotusmarket/blog/2026-12-15-compare-vcb-vs-ctg.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-12-15-compare-vcb-vs-ctg.html</guid>
+  <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+  <category>blog</category>
+  <description># VCB vs CTG: 16 Năm Dữ Liệu Chứng Minh &#34;Mua Rẻ&#34; Không Phải Lúc Nào Cũng Thắng
+
+Mua bank quality đắt hơn vẫn lời hơn mua bank rẻ — và 16 năm backtest trên thị trường Việt Nam xác nhận điều đó không phải ngẫu nhiên.
+
+Có một câu hỏi tưởng như đơn giản mà cộng đồng retail VN tranh luận mãi không xong: giữa hai ông lớn ngân hàng nhà nước, bạn chọn con tăng 275% hay con tăng 192% trong 10 năm?
+
+---
+
+## Hai…</description>
 </item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-12</title>
@@ -98,16 +122,6 @@ Hãy tưởng tượng: bạn mua cổ…</description>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
 </item>
 <item>
-  <title>📝 VHM giảm 6.8% hôm nay 03/12 — cohort lịch sử nói gì?</title>
-  <link>https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-vhm.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-vhm.html</guid>
-  <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  <category>blog</category>
-  <description>## VHM rơi gần 7% trong một phiên — RSI chạm vùng hiếm gặp
-
-Phiên hôm nay, Vinhomes (VHM) đóng cửa ở 55.000 đồng sau khi mất **6,78%** chỉ trong một phiên giao dịch. Thanh khoản đạt 1.940.700 cổ phiếu — chỉ bằng 0,4 lần trung bình 20 phiên, tức là giá rơi mà không có lực mua nào đáng kể đứng ra đỡ. Câu hỏi đặt ra từ data: những lần trước VHM rơi đến vùng RSI này, thị trường đã phản ứng ra s…</description>
-</item>
-<item>
   <title>📝 SSB giảm 6.2% hôm nay 03/12 — cohort lịch sử nói gì?</title>
   <link>https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-ssb.html</link>
   <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-ssb.html</guid>
@@ -119,6 +133,16 @@ Phiên hôm nay, cổ phiếu SSB ghi nhận mức giảm 6.25%, đóng cửa t�
 
 ---
 …</description>
+</item>
+<item>
+  <title>📝 VHM giảm 6.8% hôm nay 03/12 — cohort lịch sử nói gì?</title>
+  <link>https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-vhm.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-vhm.html</guid>
+  <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+  <category>blog</category>
+  <description>## VHM rơi gần 7% trong một phiên — RSI chạm vùng hiếm gặp
+
+Phiên hôm nay, Vinhomes (VHM) đóng cửa ở 55.000 đồng sau khi mất **6,78%** chỉ trong một phiên giao dịch. Thanh khoản đạt 1.940.700 cổ phiếu — chỉ bằng 0,4 lần trung bình 20 phiên, tức là giá rơi mà không có lực mua nào đáng kể đứng ra đỡ. Câu hỏi đặt ra từ data: những lần trước VHM rơi đến vùng RSI này, thị trường đã phản ứng ra s…</description>
 </item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-02</title>
@@ -265,28 +289,6 @@ VRE hiện đóng cửa tại **23,500 VND**, ghi nhận mức giảm **3.29%** 
   <pubDate>Wed, 18 Nov 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
-</item>
-<item>
-  <title>📊 Daily VN stock report — 2026-11-17</title>
-  <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-17.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-17.html</guid>
-  <pubDate>Tue, 17 Nov 2026 08:30:00 +0000</pubDate>
-  <category>report</category>
-  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
-</item>
-<item>
-  <title>📝 Sốc global hôm nay 17/11 — VN30 chịu ảnh hưởng ra sao? Cohort lookup</title>
-  <link>https://ducnhd.github.io/lotusmarket/blog/2026-11-17-event-global.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-11-17-event-global.html</guid>
-  <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
-  <category>blog</category>
-  <description>## Khi VIX Vượt 25 và S&amp;P Lao Dốc — VN-Index Đứng Ở Đâu?
-
-Đêm qua Wall Street không êm: S&amp;P 500 đóng cửa giảm 1.12%, Hang Seng mất thêm 1.03%, và VIX nhảy lên 25.8 — ngưỡng mà thị trường toàn cầu bắt đầu chuyển sang chế độ phòng thủ. Câu hỏi thực tế là: khi ba tín hiệu này cùng xuất hiện một lúc, lịch sử dữ liệu VN-Index cho thấy điều gì xảy ra tiếp theo?
-
----
-
-### ① Chuyện gì đang xảy ra �…</description>
 </item>
 </channel>
 </rss>
