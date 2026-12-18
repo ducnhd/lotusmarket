@@ -5,8 +5,16 @@
 <link>https://ducnhd.github.io/lotusmarket/</link>
 <description>Auto-generated Vietnamese stock market reports + open-source toolkit updates. Free, deterministic, no hot picks.</description>
 <language>vi</language>
-<lastBuildDate>Thu, 17 Dec 2026 15:17:36 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 15:13:34 +0000</lastBuildDate>
 <atom:link href="https://ducnhd.github.io/lotusmarket/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+  <title>📊 Daily VN stock report — 2026-12-18</title>
+  <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-18.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-12-18.html</guid>
+  <pubDate>Fri, 18 Dec 2026 08:30:00 +0000</pubDate>
+  <category>report</category>
+  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-17</title>
   <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-17.html</link>
@@ -281,22 +289,6 @@ S&amp;P 500 vừa ghi nhận phiên tăng +5.07% — một trong những phiên 
   <pubDate>Fri, 20 Nov 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
-</item>
-<item>
-  <title>📝 VRE hôm nay: mixed, RSI 43, Outperform — random spotlight</title>
-  <link>https://ducnhd.github.io/lotusmarket/blog/2026-11-20-random-vre.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-11-20-random-vre.html</guid>
-  <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-  <category>blog</category>
-  <description># VRE 23,500 VND: Khi &#34;Giá rẻ&#34; Không Phải Lý Do Để Mua
-
-**Cổ phiếu giảm 6% trong 20 ngày, RSI chưa chạm oversold, nhưng cộng đồng retail vẫn thì thầm &#34;đáy rồi&#34; — data nói gì khác?**
-
----
-
-## Bức tranh kỹ thuật: Đọc thẳng, không tô vẽ
-
-VRE hiện đóng cửa tại **23,500 VND**, ghi nhận mức giảm **3.29%** trong 5 phiên gần nhất và **6.00%** trong 20 ngày qua. Hai con số này, khi đặt cạnh nhau, kể một câu chuyện …</description>
 </item>
 </channel>
 </rss>
