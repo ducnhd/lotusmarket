@@ -5,8 +5,16 @@
 <link>https://ducnhd.github.io/lotusmarket/</link>
 <description>Auto-generated Vietnamese stock market reports + open-source toolkit updates. Free, deterministic, no hot picks.</description>
 <language>vi</language>
-<lastBuildDate>Wed, 23 Dec 2026 15:56:20 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 15:51:03 +0000</lastBuildDate>
 <atom:link href="https://ducnhd.github.io/lotusmarket/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+  <title>📊 Daily VN stock report — 2026-12-24</title>
+  <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-24.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-12-24.html</guid>
+  <pubDate>Thu, 24 Dec 2026 08:30:00 +0000</pubDate>
+  <category>report</category>
+  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-23</title>
   <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-23.html</link>
@@ -14,6 +22,22 @@
   <pubDate>Wed, 23 Dec 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
+<item>
+  <title>📝 Sốc global hôm nay 23/12 — VN30 chịu ảnh hưởng ra sao? Cohort lookup</title>
+  <link>https://ducnhd.github.io/lotusmarket/blog/2026-12-23-event-global.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-12-23-event-global.html</guid>
+  <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+  <category>blog</category>
+  <description>## Phố Wall bùng nổ, VIX hạ nhiệt — VN-Index hưởng lợi đến đâu?
+
+S&amp;P 500 vừa ghi nhận phiên tăng gần 5% trong một ngày. Hang Seng cũng không đứng ngoài, đóng cửa +2.90%. Câu hỏi đặt ra ngay lúc này: dòng tiền toàn cầu đang đọc tín hiệu gì, và thị trường Việt Nam sẽ phản ứng ra sao?
+
+---
+
+### ① Chuyện gì vừa xảy ra
+
+Số liệu hôm nay không cần diễn giải thêm: S&amp;P 500 tăng **+4.99%** — mức tăng …</description>
 </item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-22</title>
@@ -269,24 +293,6 @@ Hôm nay GAS đóng cửa tại **72,500 VND**, tăng **+6.62%** so với phiên
   <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-26.html</link>
   <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-26.html</guid>
   <pubDate>Thu, 26 Nov 2026 08:30:00 +0000</pubDate>
-  <category>report</category>
-  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
-</item>
-<item>
-  <title>📝 VIC giảm 6.3% hôm nay 26/11 — cohort lịch sử nói gì?</title>
-  <link>https://ducnhd.github.io/lotusmarket/blog/2026-11-26-event-mover-vic.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-11-26-event-mover-vic.html</guid>
-  <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-  <category>blog</category>
-  <description>## VIC rơi 6.28% với thanh khoản chỉ bằng 1/10 trung bình — thị trường đang im lặng hay lảng tránh?
-
-Phiên hôm nay, Vingroup (VIC) đóng cửa ở mức 230,000 VND, mất 6.28% chỉ trong một phiên. Điều bất thường không nằm ở mức giảm — mà nằm ở chỗ cú rơi này xảy ra trong tình trạng gần như vắng lặng về khối lượng. Câu hỏi mà data đặt ra: đây là nhát chém của kẻ bán tháo, hay chỉ là khoảng tr�…</description>
-</item>
-<item>
-  <title>📊 Daily VN stock report — 2026-11-25</title>
-  <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-25.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-25.html</guid>
-  <pubDate>Wed, 25 Nov 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
 </item>
