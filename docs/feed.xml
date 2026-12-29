@@ -5,8 +5,16 @@
 <link>https://ducnhd.github.io/lotusmarket/</link>
 <description>Auto-generated Vietnamese stock market reports + open-source toolkit updates. Free, deterministic, no hot picks.</description>
 <language>vi</language>
-<lastBuildDate>Mon, 28 Dec 2026 19:19:41 +0000</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 16:43:02 +0000</lastBuildDate>
 <atom:link href="https://ducnhd.github.io/lotusmarket/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+  <title>📊 Daily VN stock report — 2026-12-29</title>
+  <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-29.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-12-29.html</guid>
+  <pubDate>Tue, 29 Dec 2026 08:30:00 +0000</pubDate>
+  <category>report</category>
+  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-28</title>
   <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-28.html</link>
@@ -14,6 +22,18 @@
   <pubDate>Mon, 28 Dec 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
+<item>
+  <title>📝 GVR giảm 5.6% hôm nay 28/12 — cohort lịch sử nói gì?</title>
+  <link>https://ducnhd.github.io/lotusmarket/blog/2026-12-28-event-mover-gvr.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-12-28-event-mover-gvr.html</guid>
+  <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+  <category>blog</category>
+  <description>## GVR chạm vùng oversold RSI 28 — lịch sử 1,755 phiên nói gì tiếp theo?
+
+Hôm nay GVR đóng cửa ở 23.700 VND, giảm 5,58% chỉ trong một phiên — mức giảm đủ để khiến không ít nhà đầu tư giật mình. RSI(14) rơi xuống 28,1, chính thức lọt vào vùng oversold. Câu hỏi đặt ra: khi một cổ phiếu rơi mạnh với tín hiệu kỹ thuật như vậy, lịch sử thực sự đã phản ứng thế nào trong 60 phiên tiếp theo?
+
+---…</description>
 </item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-25</title>
@@ -273,24 +293,6 @@ Phiên hôm nay, Vinhomes (VHM) đóng cửa ở 55.000 đồng sau khi mất **
   <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-30.html</link>
   <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-30.html</guid>
   <pubDate>Mon, 30 Nov 2026 08:30:00 +0000</pubDate>
-  <category>report</category>
-  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
-</item>
-<item>
-  <title>📝 BVH tăng 6.9% hôm nay 30/11 — cohort lịch sử nói gì?</title>
-  <link>https://ducnhd.github.io/lotusmarket/blog/2026-11-30-event-mover-bvh.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-11-30-event-mover-bvh.html</guid>
-  <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-  <category>blog</category>
-  <description>## BVH bật +6.95% trong một phiên — volume lại vắng bóng, lịch sử nói gì?
-
-Bảo Việt (BVH) đóng cửa hôm nay tại **58,500 VND**, tăng **+6.95%** so với phiên trước — mức tăng một ngày hiếm thấy với một cổ phiếu thuộc nhóm bảo hiểm vốn thường vận động chậm. Điều bất thường là mức tăng mạnh như vậy lại đi kèm khối lượng giao dịch chỉ **103,320 cổ phiếu**, tương đương **0.2× MA20 volume*…</description>
-</item>
-<item>
-  <title>📊 Daily VN stock report — 2026-11-27</title>
-  <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-27.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-27.html</guid>
-  <pubDate>Fri, 27 Nov 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
 </item>
