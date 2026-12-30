@@ -5,8 +5,16 @@
 <link>https://ducnhd.github.io/lotusmarket/</link>
 <description>Auto-generated Vietnamese stock market reports + open-source toolkit updates. Free, deterministic, no hot picks.</description>
 <language>vi</language>
-<lastBuildDate>Tue, 29 Dec 2026 16:43:02 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 17:04:34 +0000</lastBuildDate>
 <atom:link href="https://ducnhd.github.io/lotusmarket/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+  <title>📊 Daily VN stock report — 2026-12-30</title>
+  <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-30.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-12-30.html</guid>
+  <pubDate>Wed, 30 Dec 2026 08:30:00 +0000</pubDate>
+  <category>report</category>
+  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-29</title>
   <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-29.html</link>
@@ -14,6 +22,18 @@
   <pubDate>Tue, 29 Dec 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
+<item>
+  <title>📝 Dòng tiền VN30 nghiêng bán hôm nay 29/12 — regime nào đang dẫn dắt?</title>
+  <link>https://ducnhd.github.io/lotusmarket/blog/2026-12-29-event-flow.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-12-29-event-flow.html</guid>
+  <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+  <category>blog</category>
+  <description>## Áp lực bán tràn qua ngưỡng cảnh báo — dòng tiền VN30+HNX30 nói gì?
+
+Hôm nay buy-pressure tổng hợp của rổ VN30+HNX30 chỉ còn **31.7%** — tức là gần 7 đồng bán ra trên mỗi 10 đồng khớp lệnh. Con số này rơi thẳng vào vùng mà hệ thống phân loại **CRISIS regime**. Câu hỏi đặt ra: khi dòng tiền nghiêng lệch đến mức này, lịch sử 9 năm cho thấy thị trường đã đi về đâu trong 60 phiên tiếp theo?
+
+…</description>
 </item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-28</title>
@@ -279,22 +299,6 @@ Phiên hôm nay, cổ phiếu SSB ghi nhận mức giảm 6.25%, đóng cửa t�
   <description>## VHM rơi gần 7% trong một phiên — RSI chạm vùng hiếm gặp
 
 Phiên hôm nay, Vinhomes (VHM) đóng cửa ở 55.000 đồng sau khi mất **6,78%** chỉ trong một phiên giao dịch. Thanh khoản đạt 1.940.700 cổ phiếu — chỉ bằng 0,4 lần trung bình 20 phiên, tức là giá rơi mà không có lực mua nào đáng kể đứng ra đỡ. Câu hỏi đặt ra từ data: những lần trước VHM rơi đến vùng RSI này, thị trường đã phản ứng ra s…</description>
-</item>
-<item>
-  <title>📊 Daily VN stock report — 2026-12-02</title>
-  <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-02.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-12-02.html</guid>
-  <pubDate>Wed, 02 Dec 2026 08:30:00 +0000</pubDate>
-  <category>report</category>
-  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
-</item>
-<item>
-  <title>📊 Daily VN stock report — 2026-11-30</title>
-  <link>https://ducnhd.github.io/lotusmarket/reports/2026-11-30.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-11-30.html</guid>
-  <pubDate>Mon, 30 Nov 2026 08:30:00 +0000</pubDate>
-  <category>report</category>
-  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
 </item>
 </channel>
 </rss>
