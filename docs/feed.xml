@@ -5,8 +5,16 @@
 <link>https://ducnhd.github.io/lotusmarket/</link>
 <description>Auto-generated Vietnamese stock market reports + open-source toolkit updates. Free, deterministic, no hot picks.</description>
 <language>vi</language>
-<lastBuildDate>Wed, 30 Dec 2026 17:04:34 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 16:39:21 +0000</lastBuildDate>
 <atom:link href="https://ducnhd.github.io/lotusmarket/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+  <title>📊 Daily VN stock report — 2026-12-31</title>
+  <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-31.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2026-12-31.html</guid>
+  <pubDate>Thu, 31 Dec 2026 08:30:00 +0000</pubDate>
+  <category>report</category>
+  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-30</title>
   <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-30.html</link>
@@ -289,16 +297,6 @@ Phiên hôm nay, cổ phiếu SSB ghi nhận mức giảm 6.25%, đóng cửa t�
 
 ---
 …</description>
-</item>
-<item>
-  <title>📝 VHM giảm 6.8% hôm nay 03/12 — cohort lịch sử nói gì?</title>
-  <link>https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-vhm.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-vhm.html</guid>
-  <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  <category>blog</category>
-  <description>## VHM rơi gần 7% trong một phiên — RSI chạm vùng hiếm gặp
-
-Phiên hôm nay, Vinhomes (VHM) đóng cửa ở 55.000 đồng sau khi mất **6,78%** chỉ trong một phiên giao dịch. Thanh khoản đạt 1.940.700 cổ phiếu — chỉ bằng 0,4 lần trung bình 20 phiên, tức là giá rơi mà không có lực mua nào đáng kể đứng ra đỡ. Câu hỏi đặt ra từ data: những lần trước VHM rơi đến vùng RSI này, thị trường đã phản ứng ra s…</description>
 </item>
 </channel>
 </rss>
