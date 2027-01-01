@@ -5,8 +5,16 @@
 <link>https://ducnhd.github.io/lotusmarket/</link>
 <description>Auto-generated Vietnamese stock market reports + open-source toolkit updates. Free, deterministic, no hot picks.</description>
 <language>vi</language>
-<lastBuildDate>Thu, 31 Dec 2026 16:39:21 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 16:52:29 +0000</lastBuildDate>
 <atom:link href="https://ducnhd.github.io/lotusmarket/feed.xml" rel="self" type="application/rss+xml" />
+<item>
+  <title>📊 Daily VN stock report — 2027-01-01</title>
+  <link>https://ducnhd.github.io/lotusmarket/reports/2027-01-01.html</link>
+  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/reports/2027-01-01.html</guid>
+  <pubDate>Fri, 01 Jan 2027 08:30:00 +0000</pubDate>
+  <category>report</category>
+  <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
+</item>
 <item>
   <title>📊 Daily VN stock report — 2026-12-31</title>
   <link>https://ducnhd.github.io/lotusmarket/reports/2026-12-31.html</link>
@@ -284,19 +292,6 @@ Hãy tưởng tượng: bạn mua cổ…</description>
   <pubDate>Thu, 03 Dec 2026 08:30:00 +0000</pubDate>
   <category>report</category>
   <description>Auto-generated daily report for the VN stock market. View on the dashboard.</description>
-</item>
-<item>
-  <title>📝 SSB giảm 6.2% hôm nay 03/12 — cohort lịch sử nói gì?</title>
-  <link>https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-ssb.html</link>
-  <guid isPermaLink="true">https://ducnhd.github.io/lotusmarket/blog/2026-12-03-event-mover-ssb.html</guid>
-  <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-  <category>blog</category>
-  <description>## SSB giảm 6.25% trong một phiên — thanh khoản cạn kiệt nói lên điều gì?
-
-Phiên hôm nay, cổ phiếu SSB ghi nhận mức giảm 6.25%, đóng cửa tại 15,000 VND. Điều đáng chú ý không chỉ là mức giảm mạnh, mà còn là bối cảnh khối lượng giao dịch cực kỳ thưa thớt đi kèm. Liệu đây là nhịp điều chỉnh kỹ thuật bình thường, hay tín hiệu gì đó sâu hơn đang được thị trường định giá lại?
-
----
-…</description>
 </item>
 </channel>
 </rss>

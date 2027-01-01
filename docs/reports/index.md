@@ -9,6 +9,7 @@ Auto-generated reports for VN stock market. New report each weekday 15:30 VN.
 [← Back to home](../)
 
 - [index](index.html)
+- [2027-01-01](2027-01-01.html)
 - [2026-12-31](2026-12-31.html)
 - [2026-12-30](2026-12-30.html)
 - [2026-12-29](2026-12-29.html)
@@ -97,4 +98,3 @@ Auto-generated reports for VN stock market. New report each weekday 15:30 VN.
 - [2026-09-01](2026-09-01.html)
 - [2026-08-31](2026-08-31.html)
 - [2026-08-28](2026-08-28.html)
-- [2026-08-27](2026-08-27.html)
